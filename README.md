@@ -1,6 +1,6 @@
 # Mainstation
 
-These are my ***learning outcomes***. Absolutely, it is seemingly _too basic_! Nonetheless, I will persist in learning, and upgrading myself!
+These are my **learning outcomes**. Absolutely, it is seemingly _too basic_! Nonetheless, I will persist in learning, and upgrading myself!
 
 By the way, wish you to have a pleasant journey in the world of programming!
 
